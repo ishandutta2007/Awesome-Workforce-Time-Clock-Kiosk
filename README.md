@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk?style=flat-square" alt="License"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=oFollow" /></a>
@@ -60,72 +60,72 @@ The global time and attendance software market is valued at approximately **$3.8
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any star badge to view the repository's stargazers.*
 
-- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern, self-hostable open-source time-tracking application built with Laravel and Vue/Inertia; supports multi-organization teams, project/task timing, and clean reporting.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured open-source HR and payroll suite with employee check-in/out, shift management, auto-attendance, and mobile/kiosk integrations (pairs with `frappe/biometric-attendance-sync-tool`).
 
-- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   Open-source business management platform (ERP/HRM/PM) featuring employee time tracking, attendance logs, and team activity dashboards.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Leading open-source web-based time-tracking application; supports a dedicated [Kiosk Plugin](https://www.kimai.org/documentation/plugin-kiosk.html) for barcode scanners, USB/Bluetooth RFID readers, and Web NFC on shared tablets.
 
-- **[Traggo](https://github.com/traggo/server)** [![GitHub Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+- **[Traggo](https://github.com/traggo/server)** [![GitHub_Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
   Self-hosted, tag-based time tracking server with a fast web UI and Docker support for lightweight team and personal time logging.
 
-- **[PunchClock](https://github.com/panicinc/PunchClock)** [![GitHub Stars](https://img.shields.io/github/stars/panicinc/PunchClock?style=social&color=white)](https://github.com/panicinc/PunchClock/stargazers)  
+- **[PunchClock](https://github.com/panicinc/PunchClock)** [![GitHub_Stars](https://img.shields.io/github/stars/panicinc/PunchClock?style=social&color=white)](https://github.com/panicinc/PunchClock/stargazers)  
   Open-source iOS in/out attendance tracking app using iBeacon and geofencing to automate office presence and punch logs.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   Open-source HR management system with attendance check-in/out, biometric device integration (ZKTeco, Anviz), geofencing, face detection add-ons, REST API, and Docker support.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Comprehensive open-source HRM system that pairs with [OrangeHRM TimeClock Lite](https://help.orangehrm.com/hc/en-us/articles/52854594386969-OrangeHRM-TimeClock-Lite) for a standalone web-based PIN punch terminal.
 
-- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   Open-source employee absence, leave, and attendance management web application for small and medium teams.
 
-- **[Frappe Biometric Attendance Sync Tool](https://github.com/frappe/biometric-attendance-sync-tool)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/biometric-attendance-sync-tool?style=social&color=white)](https://github.com/frappe/biometric-attendance-sync-tool/stargazers)  
+- **[Frappe Biometric Attendance Sync Tool](https://github.com/frappe/biometric-attendance-sync-tool)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/biometric-attendance-sync-tool?style=social&color=white)](https://github.com/frappe/biometric-attendance-sync-tool/stargazers)  
   Python utility for syncing hardware biometric punch terminals (ZKTeco, eSSL) directly into Frappe HRMS / ERPNext employee check-in records.
 
-- **[Attendance Management System (Laravel + ZKTeco)](https://github.com/aliatayee/Attendance_Management_System)** [![GitHub Stars](https://img.shields.io/github/stars/aliatayee/Attendance_Management_System?style=social&color=white)](https://github.com/aliatayee/Attendance_Management_System/stargazers)  
+- **[Attendance Management System (Laravel + ZKTeco)](https://github.com/aliatayee/Attendance_Management_System)** [![GitHub_Stars](https://img.shields.io/github/stars/aliatayee/Attendance_Management_System?style=social&color=white)](https://github.com/aliatayee/Attendance_Management_System/stargazers)  
   Laravel-based employee attendance system supporting ZKTeco fingerprint hardware terminals and manual attendance sheets.
 
-- **[Sistem Absensi Pegawai (QR Attendance)](https://github.com/ryanaidilp/sistem_absensi_pegawai)** [![GitHub Stars](https://img.shields.io/github/stars/ryanaidilp/sistem_absensi_pegawai?style=social&color=white)](https://github.com/ryanaidilp/sistem_absensi_pegawai/stargazers)  
+- **[Sistem Absensi Pegawai (QR Attendance)](https://github.com/ryanaidilp/sistem_absensi_pegawai)** [![GitHub_Stars](https://img.shields.io/github/stars/ryanaidilp/sistem_absensi_pegawai?style=social&color=white)](https://github.com/ryanaidilp/sistem_absensi_pegawai/stargazers)  
   Employee attendance web application built with Laravel, Vue, and Tailwind CSS featuring QR code check-in/out and attendance reporting.
 
-- **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub Stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
+- **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub_Stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
   Self-hosted PHP/MySQL time tracking system with punch in/out and project attribution; community Docker images available.
 
-- **[Cranberry Punch](https://github.com/cranberryware/cranberry-punch)** [![GitHub Stars](https://img.shields.io/github/stars/cranberryware/cranberry-punch?style=social&color=white)](https://github.com/cranberryware/cranberry-punch/stargazers)  
+- **[Cranberry Punch](https://github.com/cranberryware/cranberry-punch)** [![GitHub_Stars](https://img.shields.io/github/stars/cranberryware/cranberry-punch?style=social&color=white)](https://github.com/cranberryware/cranberry-punch/stargazers)  
   Open-source attendance management system designed for SMEs to let teams punch in and close work timings cleanly.
 
-- **[FacePunch](https://github.com/dekuNukem/facepunch)** [![GitHub Stars](https://img.shields.io/github/stars/dekuNukem/facepunch?style=social&color=white)](https://github.com/dekuNukem/facepunch/stargazers)  
+- **[FacePunch](https://github.com/dekuNukem/facepunch)** [![GitHub_Stars](https://img.shields.io/github/stars/dekuNukem/facepunch?style=social&color=white)](https://github.com/dekuNukem/facepunch/stargazers)  
   Raspberry Pi-based facial recognition punch clock for hardware DIY attendance kiosks.
 
-- **[QRCode-Scan Attendance](https://github.com/saadel/qrcode-scan)** [![GitHub Stars](https://img.shields.io/github/stars/saadel/qrcode-scan?style=social&color=white)](https://github.com/saadel/qrcode-scan/stargazers)  
+- **[QRCode-Scan Attendance](https://github.com/saadel/qrcode-scan)** [![GitHub_Stars](https://img.shields.io/github/stars/saadel/qrcode-scan?style=social&color=white)](https://github.com/saadel/qrcode-scan/stargazers)  
   Online employee attendance and time tracking web application using QR code scanning.
 
-- **[PHP Timeclock](https://github.com/andrew867/timeclock)** [![GitHub Stars](https://img.shields.io/github/stars/andrew867/timeclock?style=social&color=white)](https://github.com/andrew867/timeclock/stargazers)  
+- **[PHP Timeclock](https://github.com/andrew867/timeclock)** [![GitHub_Stars](https://img.shields.io/github/stars/andrew867/timeclock?style=social&color=white)](https://github.com/andrew867/timeclock/stargazers)  
   Updated open-source PHP Timeclock web terminal for simple shared-station employee punch in/out.
 
-- **[wiattend (ESP32 RFID)](https://github.com/abobija/wiattend)** [![GitHub Stars](https://img.shields.io/github/stars/abobija/wiattend?style=social&color=white)](https://github.com/abobija/wiattend/stargazers)  
+- **[wiattend (ESP32 RFID)](https://github.com/abobija/wiattend)** [![GitHub_Stars](https://img.shields.io/github/stars/abobija/wiattend?style=social&color=white)](https://github.com/abobija/wiattend/stargazers)  
   Open-source RFID attendance terminal built with MFRC522 and ESP32 for low-cost hardware badge clocking.
 
-- **[TimeTrex Community](https://github.com/timetrex/TimeTrex)** [![GitHub Stars](https://img.shields.io/github/stars/timetrex/TimeTrex?style=social&color=white)](https://github.com/timetrex/TimeTrex/stargazers)  
+- **[TimeTrex Community](https://github.com/timetrex/TimeTrex)** [![GitHub_Stars](https://img.shields.io/github/stars/timetrex/TimeTrex?style=social&color=white)](https://github.com/timetrex/TimeTrex/stargazers)  
   Open-source workforce management suite with timeclock, scheduling, attendance, job costing, and payroll; viable for air-gapped deployments.
 
-- **[TimeTrack (OpenDucks)](https://github.com/OpenDucks/timetrack)** [![GitHub Stars](https://img.shields.io/github/stars/OpenDucks/timetrack?style=social&color=white)](https://github.com/OpenDucks/timetrack/stargazers)  
+- **[TimeTrack (OpenDucks)](https://github.com/OpenDucks/timetrack)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenDucks/timetrack?style=social&color=white)](https://github.com/OpenDucks/timetrack/stargazers)  
   PHP-based time tracking with CodeClock (PIN) and QRClock (QR code) plugins, LDAP/AD authentication, and NFC login support.
 
-- **[Klukka](https://github.com/1manprojects/klukka)** [![GitHub Stars](https://img.shields.io/github/stars/1manprojects/klukka?style=social&color=white)](https://github.com/1manprojects/klukka/stargazers)  
+- **[Klukka](https://github.com/1manprojects/klukka)** [![GitHub_Stars](https://img.shields.io/github/stars/1manprojects/klukka?style=social&color=white)](https://github.com/1manprojects/klukka/stargazers)  
   Simple open-source Java time-tracking web server with browser-based project timing and Docker deployment for small teams.
 
-- **[ioBroker.time-tracker](https://github.com/sadam6752-tech/ioBroker.time-tracker)** [![GitHub Stars](https://img.shields.io/github/stars/sadam6752-tech/ioBroker.time-tracker?style=social&color=white)](https://github.com/sadam6752-tech/ioBroker.time-tracker/stargazers)  
+- **[ioBroker.time-tracker](https://github.com/sadam6752-tech/ioBroker.time-tracker)** [![GitHub_Stars](https://img.shields.io/github/stars/sadam6752-tech/ioBroker.time-tracker?style=social&color=white)](https://github.com/sadam6752-tech/ioBroker.time-tracker/stargazers)  
   ioBroker adapter with a dedicated kiosk terminal supporting RFID/NFC badges or PIN on a shared tablet, offline punch queuing, and local SQLite storage.
 
 > 🧰 **Frameworks for building custom systems**: Combine **Kimai + Kiosk Plugin** for a mature time-tracking backend with RFID/NFC/barcode punch options, **Frappe HRMS + Biometric Sync** for enterprise-grade self-hosted HR, **OrangeHRM TimeClock Lite** for a lightweight PIN-only web terminal, or **ioBroker.time-tracker** for a privacy-first local-only kiosk.
