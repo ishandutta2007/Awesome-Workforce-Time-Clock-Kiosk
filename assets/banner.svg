@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Workforce Time Clock Kiosk Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c36"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="scrimGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1120" stop-opacity="0.92"/>
+      <stop offset="75%" stop-color="#0b1120" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="64" x2="1200" y2="64"/>
+    <line x1="0" y1="128" x2="1200" y2="128"/>
+    <line x1="0" y1="192" x2="1200" y2="192"/>
+    <line x1="0" y1="256" x2="1200" y2="256"/>
+    <line x1="200" y1="0" x2="200" y2="320"/>
+    <line x1="400" y1="0" x2="400" y2="320"/>
+    <line x1="600" y1="0" x2="600" y2="320"/>
+    <line x1="800" y1="0" x2="800" y2="320"/>
+    <line x1="1000" y1="0" x2="1000" y2="320"/>
+  </g>
+
+  <!-- Animated Background Flow Lines (Right Side) -->
+  <g fill="none" stroke-width="2" opacity="0.45">
+    <path d="M 760 90 C 860 90, 880 160, 980 160" stroke="#38bdf8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 760 230 C 860 230, 880 160, 980 160" stroke="#a78bfa" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Kiosk Terminal Graphic (Right Side, Background Layer) -->
+  <g transform="translate(960, 58)">
+    <!-- Outer Pulse Ring -->
+    <circle cx="90" cy="102" r="78" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.35">
+      <animate attributeName="r" values="72;88;72" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.1;0.45" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Tablet / Kiosk Frame -->
+    <rect x="20" y="12" width="140" height="180" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+    <rect x="30" y="26" width="120" height="140" rx="8" fill="#1e293b"/>
+
+    <!-- Clock Face Inside Kiosk -->
+    <circle cx="90" cy="76" r="28" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
+    <line x1="90" y1="76" x2="90" y2="58" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0 90 76" to="360 90 76" dur="12s" repeatCount="indefinite"/>
+    </line>
+    <line x1="90" y1="76" x2="104" y2="76" stroke="#c084fc" stroke-width="2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0 90 76" to="360 90 76" dur="60s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="90" cy="76" r="3" fill="#f8fafc"/>
+
+    <!-- PIN Dots & Punch Button -->
+    <g fill="#38bdf8" opacity="0.85">
+      <circle cx="66" cy="120" r="4"/>
+      <circle cx="82" cy="120" r="4"/>
+      <circle cx="98" cy="120" r="4"/>
+      <circle cx="114" cy="120" r="4"/>
+    </g>
+    <rect x="48" y="134" width="84" height="20" rx="10" fill="url(#accentGrad)">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="90" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0b1120">CLOCK IN</text>
+  </g>
+
+  <!-- Floating Status Pills (Background Layer, Right) -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">
+    <g transform="translate(740, 72)">
+      <rect width="128" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4" fill="#22c55e">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="30" y="20" fill="#e2e8f0">PIN &amp; NFC</text>
+    </g>
+    <g transform="translate(740, 214)">
+      <rect width="142" height="32" rx="16" fill="#1e293b" stroke="#a78bfa" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="30" y="20" fill="#e2e8f0">Self-Hosted</text>
+    </g>
+  </g>
+
+  <!-- Foreground Scrim to Guarantee Title & Subtitle Readability -->
+  <rect x="0" y="0" width="760" height="320" rx="16" fill="url(#scrimGrad)"/>
+
+  <!-- Foreground Title & Subtitle (Drawn Last) -->
+  <g transform="translate(56, 86)">
+    <rect x="0" y="0" width="210" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="105" y="18" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1">CURATED ECOSYSTEM</text>
+
+    <text x="0" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#f8fafc">
+      Awesome Workforce
+    </text>
+    <text x="0" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#accentGrad)">
+      Time Clock Kiosk
+    </text>
+    <text x="0" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1">
+      Shared-Device Punch Terminals, PIN/RFID Attendance &amp; Open-Source HR Systems
+    </text>
+  </g>
+</svg>
