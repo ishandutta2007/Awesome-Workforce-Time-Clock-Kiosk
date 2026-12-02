@@ -60,7 +60,7 @@ The global time and attendance software market is valued at approximately **$3.8
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub_Stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 - **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern, self-hostable open-source time-tracking application built with Laravel and Vue/Inertia; supports multi-organization teams, project/task timing, and clean reporting.
@@ -172,3 +172,12 @@ Thank you for visiting **Awesome Workforce Time Clock Kiosk**! If this curated l
 
 **Made for small business owners, operations managers, HR administrators, and developers building transparent, self-hostable punch terminal systems.**  
 Let's make workforce time clock kiosks more open, affordable, and user-controlled.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Workforce-Time-Clock-Kiosk&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Workforce-Time-Clock-Kiosk_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Workforce-Time-Clock-Kiosk_growth.svg">
+  </picture>
+</a>
